@@ -1,10 +1,4 @@
 # -*- coding: utf-8 -*-
-"""
-Created on Tue Jul  7 10:18:37 2026
-
-@author: bhara
-"""
-
 
 n = int(input("Enter number of students: "))
 
